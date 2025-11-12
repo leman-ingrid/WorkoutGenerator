@@ -1,0 +1,176 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    overscroll-behavior: none;
+    height: 100%;
+}
+
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(to right, #f8f9fa, #e3f2fd);
+    line-height: 1.6;
+    color: #222;
+}
+
+nav{
+    background-color: #ede7f6;
+    display:flex;
+    justify-content: space-between;
+    padding: 5px 10px;
+}
+
+.nav_top {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: 15px;
+}
+
+.nav_top img{
+    background-color: #ede7f6;;
+    height: 50px;
+}
+
+.nav_top span {
+    font-family: 'Poppins', sans-serif;
+    font-size: 25px;
+    font-weight: 800;
+    background: linear-gradient(90deg, #ff416c, #ff4b2b);
+    color: transparent;
+    background-clip: text;
+    letter-spacing: 2px;
+}
+
+.nav_bottom a{
+    text-decoration: none;
+    color:black;
+}
+
+.symbol {
+    height: 35px;
+    margin-left: 10px;
+}
+
+.nav_bottom {
+    font-family: 'Kaisei Opti', serif;
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    font-size: 17px;
+    padding: 5px 0px;
+    margin-right: 45px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    cursor: pointer;
+}
+
+.nav_bottom span {
+    padding: 5px 16px;
+    border-radius: 6px;
+}
+
+.nav_bottom span:hover {
+
+    background-color: #d1c4e9;
+    color: #222;
+}
+
+.main_text {
+    font-family: 'Inter', sans-serif;
+    font-size: 25px;
+    color: #0008ff;
+    padding: 25px 45px;
+    font-weight: bold;
+}
+
+.drop-down-sub {
+    display: flex;
+    flex-direction: column;
+    width: 50vw;
+    margin: auto;
+    gap: 10px;
+}
+
+.input-text {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 50vw;
+    margin: auto;
+}
+
+
+#username {
+    padding: 8px;
+    border: 2px solid navy;
+    border-radius: 6px;
+    background-color: #f5f5f5;
+    font-size: 16px;
+    color: darkblue;
+    cursor: pointer;
+}
+
+.label {
+    font-size: 18px;
+}
+
+#food {
+    padding: 8px;
+    border: 2px solid navy;
+    border-radius: 6px;
+    background-color: #f5f5f5;
+    font-size: 16px;
+    color: #8e8e8e;
+    cursor: pointer;
+}
+
+#food option {
+    background: white;
+    color: black;
+    padding: 5px;
+}
+
+.drop-down {
+
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    max-width: 60vw;
+    margin: 0px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.drop-down select {
+    transition: all 0.3s ease;
+}
+
+.drop-down button {
+    background: linear-gradient(to right, #73d7ed, #49a1b7);
+    width: 50vw;
+    margin: auto;
+    padding: 10px 8px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 15px;
+    border-radius: 10px;
+    border: 1px solid white;
+}
+
+.drop-down button:hover {
+    background: linear-gradient(to right, #5cd5f0, #32a0bc);
+}

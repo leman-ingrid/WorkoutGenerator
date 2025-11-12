@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workout Plan</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        header {
+            background-color: #ede7f6;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(to right, #f8f9fa, #e3f2fd);
+            color: #333;
+            line-height: 1.6;
+            padding-bottom: 20px;
+        }
+
+        /* Navbar */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 5px 40px;
+        }
+
+        header h1 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 800;
+            background: linear-gradient(90deg, #ff416c, #ff4b2b);
+            color: transparent;
+            background-clip: text;
+            letter-spacing: 2px;
+            font-size: 25px;
+        }
+
+        .logo {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            align-items: center;
+        }
+
+        header img {
+            height: 50px;
+        }
+
+        nav {
+            display: flex;
+            font-family: 'Kaisei Opti', serif;
+            font-weight: 600;
+            gap: 40px;
+            font-size: 17px;
+        }
+
+        nav a:hover {
+            padding: 5px 0px;
+            background-color: #d1c4e9;
+            color: #222;
+        }
+
+        nav a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: #333;
+        }
+
+        /* Title Section */
+        .title {
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        .title h2 {
+            font-size: 1.8rem;
+            margin-bottom: 8px;
+            color:#ff416c
+        }
+
+        .title p {
+            color: #777;
+            font-size: 1rem;
+        }
+
+        /* Grid Layout */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .card {
+            background: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+            font-size: 1.2rem;
+        }
+
+        .card ul {
+            list-style: none;
+        }
+
+        .card ul li {
+            margin-bottom: 8px;
+            padding-left: 18px;
+            position: relative;
+        }
+
+        .card ul li::before {
+            content: "•";
+            color: #00a9b7;
+            position: absolute;
+            left: 0;
+        }
+
+        .rest {
+            color: #777;
+            font-style: italic;
+        }
+
+        .rest-tag {
+            display: inline-block;
+            background: #e6f7f8;
+            color: #00a9b7;
+            font-size: 0.75rem;
+            padding: 2px 6px;
+            border-radius: 5px;
+            margin-left: 5px;
+        }
+
+        /* Buttons */
+        .buttons {
+            display: flex;
+            justify-content: center;
+            margin-top: 30px;
+            gap: 15px;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        .btn-primary {
+            background: #00a9b7;
+            color: #fff;
+        }
+
+        .btn-secondary {
+            background: #f1f1f1;
+            color: #333;
+        }
+
+        /* Nav HTML CSS you provided */
+        nav {
+            background-color: #ede7f6;
+            display: flex;
+            justify-content: space-between;
+            padding: 5px 10px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav_top {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-left: 15px;
+        }
+
+        .nav_top img {
+            background-color: #ede7f6;
+            height: 50px;
+        }
+
+        .nav_top span {
+            font-family: 'Poppins', sans-serif;
+            font-size: 25px;
+            font-weight: 800;
+            background: linear-gradient(90deg, #ff416c, #ff4b2b);
+            color: transparent;
+            background-clip: text;
+            letter-spacing: 2px;
+        }
+
+        .symbol {
+            height: 35px;
+            margin-left: 10px;
+        }
+
+        .nav_bottom {
+            font-family: 'Kaisei Opti', serif;
+            font-weight: 600;
+            display: flex;
+
+            /*chatgpt code */
+            justify-content: center;
+            gap: 40px;
+            font-size: 17px;
+            padding: 5px 0px;
+            margin-right: 45px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            cursor: pointer;
+        }
+
+        .nav_bottom span {
+            padding: 5px 16px;
+            border-radius: 6px;
+        }
+
+        .nav_bottom span:hover {
+            /* background-color: #f9b16f;
+    color: rgb(40, 38, 38) */
+
+            background-color: #d1c4e9;
+            color: #222;
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Sigmar+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Kaisei+Opti&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav>
+
+        <div class="nav_top">
+            <img src="AssetsHome\Symbol11.png" class="symbol">
+            <span>PulseFit</span>
+        </div>
+        <div class="nav_bottom">
+            <span>Home</span>
+            <span>Workout Generator</span>
+            <span>About Us</span>
+        </div>
+    </nav>
+
+
+    <div class="title" >
+        <h2>Your Personal Workout Plan</h2>
+        <p>Follow this plan to achieve your fitness goals</p>
+    </div>
+
+    <!-- Workout Plan Grid -->
+    <div class="grid">
+        <div class="card">
+            <h3>Day 1</h3>
+            <ul>
+                <li>High Knees</li>
+                <li>Mountain Climbers</li>
+                <li>Skater Hops</li>
+                <li>Running in Place</li>
+                <li>Bicycle Crunches</li>
+                <li>Burpees</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Day 2</h3>
+            <ul>
+                <li>Jumping Jacks</li>
+                <li>Burpees</li>
+                <li>Jump Squats</li>
+                <li>Bicycle Crunches</li>
+                <li>Skater Hops</li>
+                <li>High Knees</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Day 3</h3>
+            <ul>
+                <li>Running in Place</li>
+                <li>Plank Jacks</li>
+                <li>Burpees</li>
+                <li>Bicycle Crunches</li>
+                <li>Skater Hops</li>
+                <li>Mountain Climbers</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Day 4</h3>
+            <ul>
+                <li>Jump Squats</li>
+                <li>Skater Hops</li>
+                <li>Plank Jacks</li>
+                <li>Mountain Climbers</li>
+                <li>Jumping Jacks</li>
+                <li>High Knees</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Day 5</h3>
+            <ul>
+                <li>Jumping Jacks</li>
+                <li>Running in Place</li>
+                <li>High Knees</li>
+                <li>Jump Squats</li>
+                <li>Plank Jacks</li>
+                <li>Bicycle Crunches</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Day 6 <span class="rest-tag">REST</span></h3>
+            <p class="rest">Rest day - Allow your muscles to recover</p>
+        </div>
+
+        <div class="card">
+            <h3>Day 7 <span class="rest-tag">REST</span></h3>
+            <p class="rest">Rest day - Allow your muscles to recover</p>
+        </div>
+    </div>
+
+    <!-- Buttons -->
+    <div class="buttons">
+        <button class="btn btn-primary">Regenerate Plan</button>
+        <button class="btn btn-secondary">Back to Form</button>
+    </div>
+</body>
+
+</html>

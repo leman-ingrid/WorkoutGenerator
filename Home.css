@@ -1,0 +1,162 @@
+/* Global */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Inter, sans-serif;
+  background: linear-gradient(to right, #f8f9fa, #e3f2fd);
+  color: #0f172a;
+}
+
+.page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Container */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* ========== NAVBAR ========== */
+nav {
+  background-color: #ede7f6;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 10px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Left Section (Logo + Title) */
+.nav_top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: 15px;
+}
+
+.nav_top img {
+  height: 50px;
+}
+
+.nav_top span {
+  font-family: 'Poppins', sans-serif;
+  font-size: 25px;
+  font-weight: 800;
+  background: linear-gradient(90deg, #ff416c, #ff4b2b);
+  color: transparent;
+  background-clip: text;
+  letter-spacing: 2px;
+}
+
+.symbol {
+  height: 35px;
+  margin-left: 10px;
+}
+
+/* Right Section (Menu Links) */
+.nav_bottom {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  font-family: 'Kaisei Opti', serif;
+  font-weight: 600;
+  font-size: 17px;
+  padding: 5px 0px;
+  margin-right: 45px;
+  cursor: pointer;
+  color: #333333;
+}
+
+.nav_bottom a {
+  text-decoration: none;
+  color: black;
+}
+
+.nav_bottom span {
+  padding: 5px 16px;
+  border-radius: 6px;
+  transition: all 0.2s ease-in-out;
+}
+
+.nav_bottom span:hover {
+  background-color: #d1c4e9;
+  color: #222;
+}
+
+/* Buttons */
+.btn {
+  padding: 0.8rem 1.8rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: background 0.2s ease-in-out;
+}
+
+.btn.primary {
+  background: #2013ec;
+  color: white;
+}
+
+.btn.primary:hover {
+  background: #0f6ed4;
+}
+
+.btn.secondary {
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+.btn.secondary:hover {
+  background: rgba(19, 127, 236, 0.15);
+}
+
+/* Hero Section */
+
+.main {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 0;
+}
+
+.hero {
+  text-align: center;
+  max-width: 700px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: rgba(15, 23, 42, 0.8);
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav_bottom {
+    display: none;
+  }
+}

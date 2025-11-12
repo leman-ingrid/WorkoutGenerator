@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FitGen - Workout Generator</title>
+</head>
+
+<body style="font-family: 'Inter', sans-serif; background-color: #f6f7f8; color: #1e293b; margin: 0; padding: 0;">
+
+    <div class="container">
+        <header class="header" style="display:flex; justify-content:center; align-items:center; position:sticky; top:0; padding:30px 0;">
+            <div class="nav_top" style="display:flex; align-items:center; gap:10px; margin-left:15px;">
+                <img src="AssetsHome/Symbol11.png" alt="Logo" style="height:70px;" />
+                <span style="font-family: 'Poppins', sans-serif; font-size:30px; font-weight:800; background:linear-gradient(90deg, #ff416c, #ff4b2b); color:transparent; background-clip:text; -webkit-background-clip:text; letter-spacing:2px;">
+                    PulseFit
+                </span>
+            </div>
+        </header>
+
+        <main class="main" style="display:flex; justify-content:center; align-items:center; padding:15px 16px;">
+            <div class="card" style="background-color:white; padding:40px; border-radius:16px; box-shadow:0 4px 10px rgba(0,0,0,0.1); max-width:400px; width:100%; text-align:center;">
+                <h2 style="font-size:1.8rem; font-weight:800; margin-bottom:24px;">Get Started with FitGen</h2>
+
+                <div class="tabs" style="display:flex; justify-content:center; gap:40px; margin-bottom:24px; border-bottom:1px solid #e2e8f0;">
+                    <a href="#" class="tab active" style="text-decoration:none; color:#137fec; font-weight:500; padding:12px 0; border-bottom:2px solid #137fec;">Sign Up</a>
+                    <a href="#" class="tab" style="text-decoration:none; color:#64748b; font-weight:500; padding:12px 0; border-bottom:2px solid transparent;">Log In</a>
+                </div>
+
+                <form class="form" style="display:flex; flex-direction:column; gap:16px; margin-bottom:16px;">
+                    <input type="email" placeholder="Email address" required
+                        style="padding:12px; border-radius:6px; border:1px solid #cbd5e1; font-size:0.9rem;" />
+                    <input type="password" placeholder="Password" required
+                        style="padding:12px; border-radius:6px; border:1px solid #cbd5e1; font-size:0.9rem;" />
+                    <input type="password" placeholder="Confirm Password" required
+                        style="padding:12px; border-radius:6px; border:1px solid #cbd5e1; font-size:0.9rem;" />
+                    <button type="submit" class="btn btn-primary full"
+                        style="padding:8px 16px; font-weight:700; font-size:0.9rem; border-radius:8px; border:none; cursor:pointer; background-color:#137fec; color:white; width:100%;">Create Account</button>
+                </form>
+
+                <p class="footer-text" style="font-size:0.9rem; color:#475569;">
+                    Already have an account?
+                    <a href="#" class="login-link" style="color:#137fec; text-decoration:none;">Log In</a>
+                </p>
+            </div>
+        </main>
+    </div>
+
+    <script src="generator.js"></script>
+</body>
+
+</html>

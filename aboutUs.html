@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About FitGen</title>
+  <link href="https://fonts.googleapis.com/css2?family=Sigmar+One&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Kaisei+Opti&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(to right, #f8f9fa, #e3f2fd);
+      color: #1c2834;
+      line-height: 1.6;
+    }
+
+    nav {
+      background-color: #ede7f6;
+      display: flex;
+      justify-content: space-between;
+      padding: 5px 10px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .nav_bottom a {
+      text-decoration: none;
+      color: black;
+    }
+
+    .nav_top {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-left: 15px;
+    }
+
+    .nav_top img {
+      background-color: #ede7f6;
+      height: 50px;
+    }
+
+    .nav_top span {
+      font-family: 'Poppins', sans-serif;
+      font-size: 25px;
+      font-weight: 800;
+      background: linear-gradient(90deg, #ff416c, #ff4b2b);
+      color: transparent;
+      background-clip: text;
+      letter-spacing: 2px;
+    }
+
+    .symbol {
+      height: 35px;
+      margin-left: 10px;
+    }
+
+    .nav_bottom {
+      font-family: 'Kaisei Opti', serif;
+      font-weight: 600;
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      font-size: 17px;
+      padding: 5px 0px;
+      margin-right: 45px;
+      cursor: pointer;
+    }
+
+    .nav_bottom span {
+      padding: 5px 16px;
+      border-radius: 6px;
+    }
+
+    .nav_bottom span:hover {
+      background-color: #d1c4e9;
+      color: #222;
+    }
+
+    /* ✅ Page container */
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    .title {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .title h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: #1c2834;
+    }
+
+    .title p {
+      margin-top: 15px;
+      font-size: 1.1rem;
+      color: #555;
+    }
+
+    /* ✅ About section box */
+    .about-box {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+      padding: 40px;
+      margin-bottom: 30px;
+      border: 2px solid black;
+    }
+
+    .about-box h2 {
+      font-size: 1.6rem;
+      font-weight: 700;
+      margin-bottom: 15px;
+      color: #1c2834;
+    }
+
+    .about-box p {
+      color: #666;
+      font-size: 1rem;
+      line-height: 1.8;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ✅ Navbar -->
+  <nav>
+    <div class="nav_top">
+      <img src="AssetsHome\Symbol11.png" class="symbol">
+      <span>PulseFit</span>
+    </div>
+    <div class="nav_bottom">
+      <span><a href="Home.html">Home</a></span>
+      <span><a href="generator.html">Workout Generator</a></span>
+      <span><a href="aboutUs.html">About Us</a></span>
+    </div>
+  </nav>
+
+  <!-- ✅ Main Content -->
+  <div class="container">
+    <div class="title">
+      <h1>About FitGen</h1>
+      <p>A minimalist workout generator built for an academic assignment, showcasing the power of pure HTML &amp; CSS.
+      </p>
+    </div>
+
+    <div class="about-box">
+      <h2>Project Overview</h2>
+      <p>
+        FitGen is a workout generator project created as part of an academic assignment. The project was built using
+        only
+        HTML and CSS, focusing on creating a clean, minimal, and responsive design. The goal was to demonstrate
+        proficiency in front-end development by building a functional and visually appealing web application without the
+        use of JavaScript or any frameworks.
+      </p>
+    </div>
+
+    <div class="about-box">
+      <h2>Design Philosophy</h2>
+      <p>
+        The design of FitGen emphasizes centered content, soft shadows, rounded corners, and clean typography to provide
+        a user-friendly experience. The website maintains consistent styling across all pages, ensuring a cohesive and
+        professional look. The workout generator allows users to create customized workout routines based on their
+        preferences, showcasing the ability to structure and present dynamic content effectively using only HTML and
+        CSS.
+      </p>
+    </div>
+
+    <div class="about-box">
+      <h2>Technical Achievement</h2>
+      <p>
+        This project serves as a testament to the power of HTML and CSS in building modern web applications. By adhering
+        to best practices and focusing on design principles, FitGen delivers a polished and functional workout
+        generation tool that is both aesthetically pleasing and easy to use.
+      </p>
+    </div>
+  </div>
+
+</body>
+
+</html>
